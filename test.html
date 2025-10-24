@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Web Test Hóa Đơn (Giống Form Thật)</title>
+    <style>
+        /* CSS để giao diện trông giống với ảnh chụp màn hình */
+        body {
+            background-color: #ccc;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        #bill {
+            background-color: white;
+            width: 487px;
+            height: 723px;
+            padding: 15px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.5);
+            border: 1px solid #999;
+        }
+        .bill-title, .tenant-name {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .data-period, .total {
+            margin: 15px 0;
+            font-size: 18px;
+        }
+        .date.from, .date.to, .result {
+            font-weight: bold;
+        }
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        .data-table th, .data-table td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: center;
+        }
+        .data-table th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Bắt đầu cấu trúc giống hệt trang hóa đơn thật -->
+    <div id="bill">
+        <div class="contents-area">
+            <div id="p1" class="page">
+
+                <!-- Tên hóa đơn -->
+                <div class="bill-title" param="bill_title">Bill</div>
+                <div class="tenant-name">Hóa đơn điện lạnh SH2</div>
+
+                <!-- Kỳ thanh toán -->
+                <div class="data-period">
+                    <span class="caption mls" param="period">Period</span>
+                    <span class="date from">01 Jul 2025</span>
+                    <span> to </span>
+                    <span class="date to">31 Jul 2025</span>
+                </div>
+
+                <!-- Tổng tiền -->
+                <div class="total">
+                    <span class="caption mls" param="total">Total</span>
+                    <span class="currency">VND</span>
+                    <span class="result">415451456</span>
+                </div>
+
+                <!-- Bảng dữ liệu chi tiết -->
+                <!-- Đây là phần quan trọng nhất -->
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <!-- Tiêu đề cột (giống trong ảnh) -->
+                            <th class="c2 mls" param="pconsume">Power Consumption</th>
+                            <th class="c3 mls" param="price">Price</th>
+                            <th class="c4 mls" param="uprice">Unit Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <!-- Dữ liệu của cột (đây là phần code đang tìm) -->
+                            <!-- Tôi sẽ dùng class "power" và "unit-price" mà tiện ích đang tìm kiếm -->
+                            <td class="power">25.3</td>
+                            <td>25915656</td>
+                            <td class="unit-price">4,200</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

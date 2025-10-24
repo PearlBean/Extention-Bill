@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta
+      name="Viewport"
+      content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <!--<link rel="stylesheet" href="/css/styles.css" /> -->
+    <title>SVMPC1 Ver.2.1.17</title>
+    <style>
+      .content {
+        margin: auto;
+        width: 98%;
+        border: 1px solid rgb(133, 133, 133);
+        padding: 10px;
+        overflow: auto;
+      }
+
+      @media print {
+        #idPrint {
+          display: none;
+        }
+      }
+      @media print {
+	  @page { margin-bottom: 0; }
+}
+      #logoDaikin {
+        width: 200px;
+        height: 50px;
+        margin-top: 5px;
+        margin-bottom: 10px;
+      }
+      #logoHomylandRiverSide{
+      	float: right;
+      	width: 200px;
+        height: 100px;
+        margin-right: 30px;
+      }
+
+      .tenant-name {
+        font-size: 25px;
+        font-weight: bold;
+      }
+      #idHr{
+      	color: black;
+      }
+
+      .textDay {
+        font-size: 20px;
+        margin-bottom: 20px;
+        margin-left: 10px;
+      }
+
+      .textDayTo {
+        font-weight: bold;
+      }
+
+      table,
+      th,
+      td {
+        border: 1px solid black;
+        border-collapse: collapse;
+        text-align: center;
+      }
+
+      table {
+        width: 100%;
+      }
+
+      th {
+        height: 30px;
+        font-size: 18px;
+      }
+
+      td {
+        font-size: 15px;
+        height: 20px;
+      }
+
+      .btnFunction {
+        margin-bottom: 5px;
+        float: right;
+      }
+
+      .contentEndBill {
+        font-size: 25px;
+        float: right;
+        margin: 10px;
+        margin-top: 15px;
+      }
+
+      #sumPriceBill {
+        font-weight: bold;
+      }
+
+      .textSign {
+        float: right;
+        text-align: center;
+        margin-right: 50px;
+        margin-bottom: 60px
+
+      }
+      .textPrice{
+      	margin-top: 40px;
+      	margin-left: 10px;
+      }
+      .numPage{
+      	float: right;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="content">
+      <div class="btnFunction">
+        <div>
+          <!--<button id="idPrint" onclick="window.print()">In hóa đơn</button>-->
+        </div>
+      </div>
+      <div class="logoBill">
+        <img
+          id="logoDaikin"
+          alt="icon Daikin"
+          src="./logo/logo-daikin-1.png"
+        />
+        <img
+          id="logoHomylandRiverSide"
+          alt="Homyland RiverSide"
+          src="./logo/cafereal-homyland-riverside-min.png"
+        />
+      </div>
+
+      <div class="contentBill">
+        <div class="tenant-name" id = "name"></div>
+        <hr  color="black"  />
+        <div class="textDay">
+          <span>Giai Đoạn: từ ngày </span>
+          <span class="textDayTo" id="dayBefore"></span>
+          <span>đến</span>
+          <span class="textDayTo" id="dayAfter"></span>
+          <span>.</span>
+        </div>
+
+        <table>
+          <tr>
+            <th>Điện năng tiêu thụ</th>
+            <th>Đơn giá</th>
+            <th>Thành tiền</th>
+          </tr>
+          <tr>
+            <td id="electricUsed"></td>
+            <td id="unitPrice"></td>
+            <td id="electricPrire"></td>
+          </tr>
+        </table>
+        <div class="contentEndBill">
+          <span>Tổng:</span>
+          <span id="sumPriceBill"> </span>
+          <span>vnd</span>
+        </div>
+        <div class="textPrice">
+        	<span>Bằng chữ:</span><span><hr/></span>
+        </div>
+
+        <div class="textSign">
+          <p>Homyland RiverSide</p>
+          <p id="daySign">Ngày___tháng___năm___</p>  
+        </div>
+      </div>
+    </div>
+    <p class="numPage">1/1</p>
+  </body>
+
+  <script src = "options.js"> </script>
+</html>
